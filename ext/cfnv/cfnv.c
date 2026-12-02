@@ -2,9 +2,7 @@
 #include <stdint.h>
 #include <string.h>
 
-static VALUE
-
-fnv_fnv132(VALUE self, VALUE arg) {
+static VALUE fnv_fnv132(VALUE self, VALUE arg) {
   char *str = NULL;
   uint32_t offset_basis = 2166136261U;
   uint32_t cFNV_PRIME = 16777619U;
@@ -22,7 +20,7 @@ fnv_fnv132(VALUE self, VALUE arg) {
   return INT2FIX(hash);
 }
 
-fnv_fnv1a32(VALUE self, VALUE arg) {
+static VALUE fnv_fnv1a32(VALUE self, VALUE arg) {
   char *str = NULL;
   uint32_t offset_basis = 2166136261U;
   uint32_t cFNV_PRIME = 16777619U;
@@ -40,7 +38,7 @@ fnv_fnv1a32(VALUE self, VALUE arg) {
   return INT2FIX(hash);
 }
 
-fnv_fnv164(VALUE self, VALUE arg) {
+static VALUE fnv_fnv164(VALUE self, VALUE arg) {
   char *str = NULL;
   uint64_t offset_basis = 14695981039346656037U;
   uint64_t cFNV_PRIME   = 1099511628211U;
@@ -58,7 +56,7 @@ fnv_fnv164(VALUE self, VALUE arg) {
   return INT2FIX(hash);
 }
 
-fnv_fnv1a64(VALUE self, VALUE arg) {
+static VALUE fnv_fnv1a64(VALUE self, VALUE arg) {
   char *str = NULL;
   uint64_t offset_basis = 14695981039346656037U;
   uint64_t cFNV_PRIME   = 1099511628211U;
@@ -76,7 +74,7 @@ fnv_fnv1a64(VALUE self, VALUE arg) {
   return INT2FIX(hash);
 }
 
-void Init_cfnv() {
+void Init_cfnv(void) {
   /*Fnv classを定義*/
   VALUE cFnv = rb_define_class("CFnv", rb_cObject);
   /*fnv132 methodを定義*/
