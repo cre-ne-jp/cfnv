@@ -6,7 +6,7 @@ require "cfnv/version"
 Gem::Specification.new do |spec|
   spec.name          = "cfnv"
   spec.version       = CFnv::VERSION
-  spec.authors       = ["cre-ne-jp"]
+  spec.authors       = ["g-ken", "cre-ne-jp"]
   spec.email         = ["tech@cre.ne.jp"]
 
   spec.summary       = %q{fnv1 and fnv1a hash algo in C-Extentions.}
@@ -20,7 +20,7 @@ Gem::Specification.new do |spec|
 #  if spec.respond_to?(:metadata)
 #    spec.metadata["allowed_push_host"] = "TODO: Set to 'http://mygemserver.com'"
 #    spec.metadata["homepage_uri"] = spec.homepage
-#    spec.metadata["source_code_uri"] = "https://github.com/g-ken/cfnv"
+#    spec.metadata["source_code_uri"] = "https://github.com/cre-ne-jp/cfnv"
 #  else
 #    raise "RubyGems 2.0 or newer is required to protect against " \
 #      "public gem pushes."

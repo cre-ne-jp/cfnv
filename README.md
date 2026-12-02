@@ -38,6 +38,8 @@ Bug reports and pull requests are welcome on GitHub at https://github.com/cre-ne
 
 The gem is available as open source under the terms of the [MIT License](LICENSE.txt).
 
+This project original author is [g-ken](https://github.com/g-ken).
+
 ## Code of Conduct
 
 Everyone interacting in the CFnv project’s codebases, issue trackers, chat rooms and mailing lists is expected to follow the [code of conduct](https://github.com/[USERNAME]/c_fnv/blob/master/CODE_OF_CONDUCT.md).
