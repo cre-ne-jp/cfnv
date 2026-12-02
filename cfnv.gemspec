@@ -6,12 +6,12 @@ require "cfnv/version"
 Gem::Specification.new do |spec|
   spec.name          = "cfnv"
   spec.version       = CFnv::VERSION
-  spec.authors       = ["g-ken"]
-  spec.email         = ["31506@toyota.kosen-ac.jp"]
+  spec.authors       = ["cre-ne-jp"]
+  spec.email         = ["tech@cre.ne.jp"]
 
   spec.summary       = %q{fnv1 and fnv1a hash algo in C-Extentions.}
   spec.description   = %q{fnv1 and fnv1a hash algo in C-Extentions.}
-  spec.homepage      = "https://github.com/g-ken/cfnv"
+  spec.homepage      = "https://github.com/cre-ne-jp/cfnv"
   spec.license       = "MIT"
   spec.extensions    = %w[ext/cfnv/extconf.rb]
 
